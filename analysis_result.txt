@@ -1,2 +1,0 @@
-I can see: Building, Apartment, City, High-rise building, Urban area
-Objects detected: Building, Building, Building

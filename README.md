@@ -9,7 +9,7 @@ This repo contains branches with scripts for captioning images with JoyCaption a
 ## Installation
 [Clone this repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and navigate to the image-analysis directory:
 ```bash
-git clone git@github.com:jwjacobson/image-generation.git && cd image-analysis
+git clone git@github.com:jwjacobson/image-analysis.git && cd image-analysis
 ```
 
 Switch to the desired branch:

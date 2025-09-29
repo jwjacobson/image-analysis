@@ -7,9 +7,14 @@ This script lets you generate captions for images on the command line using grad
 2. [uv](https://docs.astral.sh/uv/getting-started/installation/) (to manage dependencies and Python versions)
 
 ## Installation
-Just [Clone this repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and navigate to the image-generation directory:
+[Clone this repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and navigate to the image-generation directory:
 ```bash
 git clone git@github.com:jwjacobson/image-analysis.git && cd image-analysis
+```
+
+Switch to the joycaption branch:
+```bash
+git switch joycaption
 ```
 
 ## Running the script
